@@ -1,0 +1,167 @@
+{
+  "extensionName": {
+    "message": "实时字幕"
+  },
+  "extensionDescription": {
+    "message": "为网页媒体或麦克风音频生成字幕。"
+  },
+  "source": {
+    "message": "音频来源"
+  },
+  "sourceMedia": {
+    "message": "网页媒体"
+  },
+  "sourceMicrophone": {
+    "message": "麦克风"
+  },
+  "microphoneHint": {
+    "message": "如需回环音频，请将系统输入设为监听源。"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "fontSize": {
+    "message": "字号（像素）"
+  },
+  "transparency": {
+    "message": "背景透明度"
+  },
+  "start": {
+    "message": "开始字幕"
+  },
+  "stop": {
+    "message": "停止字幕"
+  },
+  "resetPosition": {
+    "message": "重置位置"
+  },
+  "resetDefaults": {
+    "message": "恢复默认设置"
+  },
+  "captions": {
+    "message": "字幕"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "downloadLanguage": {
+    "message": "下载语言模型"
+  },
+  "listening": {
+    "message": "正在聆听"
+  },
+  "waiting": {
+    "message": "等待语音"
+  },
+  "starting": {
+    "message": "正在启动…"
+  },
+  "stopping": {
+    "message": "正在停止…"
+  },
+  "modelNeeded": {
+    "message": "请先下载此语言的模型。"
+  },
+  "downloading": {
+    "message": "正在下载语言模型…"
+  },
+  "downloadFailed": {
+    "message": "下载失败。请重试。"
+  },
+  "languageUnavailable": {
+    "message": "Firefox 不支持此语言。"
+  },
+  "unsupported": {
+    "message": "此 Firefox 无法使用语音识别。"
+  },
+  "pageUnavailable": {
+    "message": "无法在此页面运行字幕。"
+  },
+  "noMedia": {
+    "message": "未找到正在播放的媒体。请先播放音频。"
+  },
+  "noMediaAudio": {
+    "message": "无法捕获音频。请尝试麦克风模式。"
+  },
+  "autoplayBlocked": {
+    "message": "请允许此页面自动播放后重试。"
+  },
+  "audioEnded": {
+    "message": "网页音频已结束。请重新启动字幕。"
+  },
+  "permissionDenied": {
+    "message": "权限被拒绝。请检查 Firefox 权限。"
+  },
+  "captureFailed": {
+    "message": "音频捕获失败。请检查音频来源后重试。"
+  },
+  "networkError": {
+    "message": "语音服务不可用。请重试。"
+  },
+  "recognitionError": {
+    "message": "语音识别失败。请重试。"
+  },
+  "storageError": {
+    "message": "无法保存设置。"
+  },
+  "actionFailed": {
+    "message": "操作失败。请重试。"
+  },
+  "settingsChanged": {
+    "message": "音频来源或语言已更改。请重新启动字幕。"
+  },
+  "positionReset": {
+    "message": "位置已重置。"
+  },
+  "defaultsReset": {
+    "message": "已恢复默认设置。"
+  },
+  "languageEnglishUS": {
+    "message": "英语（美国）"
+  },
+  "languageEnglishGB": {
+    "message": "英语（英国）"
+  },
+  "languageChineseCN": {
+    "message": "中文（简体）"
+  },
+  "languageChineseTW": {
+    "message": "中文（繁体）"
+  },
+  "languageSpanish": {
+    "message": "西班牙语"
+  },
+  "languageFrench": {
+    "message": "法语"
+  },
+  "languageGerman": {
+    "message": "德语"
+  },
+  "languageItalian": {
+    "message": "意大利语"
+  },
+  "languageJapanese": {
+    "message": "日语"
+  },
+  "languageKorean": {
+    "message": "韩语"
+  },
+  "languagePortuguese": {
+    "message": "葡萄牙语（巴西）"
+  },
+  "languageHindi": {
+    "message": "印地语"
+  },
+  "languageArabic": {
+    "message": "阿拉伯语"
+  },
+  "overlayControls": {
+    "message": "拖动字幕可移动，拖动边缘可调整大小。方向键移动，Alt 加方向键调整大小。"
+  },
+  "waitingMedia": {
+    "message": "等待媒体播放"
+  },
+  "languageCheckFailed": {
+    "message": "无法检查此语言。请重试。"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "extensionName": {
+    "message": "Live Captions"
+  },
+  "extensionDescription": {
+    "message": "Caption page media or microphone audio."
+  },
+  "source": {
+    "message": "Audio source"
+  },
+  "sourceMedia": {
+    "message": "Page media"
+  },
+  "sourceMicrophone": {
+    "message": "Microphone"
+  },
+  "microphoneHint": {
+    "message": "For loopback, set your system input to a monitor source."
+  },
+  "language": {
+    "message": "Language"
+  },
+  "fontSize": {
+    "message": "Font size (px)"
+  },
+  "transparency": {
+    "message": "Background transparency"
+  },
+  "start": {
+    "message": "Start captions"
+  },
+  "stop": {
+    "message": "Stop captions"
+  },
+  "resetPosition": {
+    "message": "Reset position"
+  },
+  "resetDefaults": {
+    "message": "Reset defaults"
+  },
+  "captions": {
+    "message": "Captions"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "downloadLanguage": {
+    "message": "Download language"
+  },
+  "listening": {
+    "message": "Listening"
+  },
+  "waiting": {
+    "message": "Waiting for speech"
+  },
+  "starting": {
+    "message": "Starting..."
+  },
+  "stopping": {
+    "message": "Stopping..."
+  },
+  "modelNeeded": {
+    "message": "Download this language to start."
+  },
+  "downloading": {
+    "message": "Downloading language..."
+  },
+  "downloadFailed": {
+    "message": "Download failed. Try again."
+  },
+  "languageUnavailable": {
+    "message": "This language is unavailable in Firefox."
+  },
+  "unsupported": {
+    "message": "Speech recognition is unavailable in this Firefox."
+  },
+  "pageUnavailable": {
+    "message": "Captions cannot run on this page."
+  },
+  "noMedia": {
+    "message": "No playing media. Play audio first."
+  },
+  "noMediaAudio": {
+    "message": "No capturable audio. Try Microphone."
+  },
+  "autoplayBlocked": {
+    "message": "Allow autoplay on this page, then retry."
+  },
+  "audioEnded": {
+    "message": "Page audio ended. Start again."
+  },
+  "permissionDenied": {
+    "message": "Permission denied. Check Firefox permissions."
+  },
+  "captureFailed": {
+    "message": "Audio capture failed. Check the source and retry."
+  },
+  "networkError": {
+    "message": "Speech service unavailable. Try again."
+  },
+  "recognitionError": {
+    "message": "Speech recognition failed. Try again."
+  },
+  "storageError": {
+    "message": "Could not save settings."
+  },
+  "actionFailed": {
+    "message": "Action failed. Try again."
+  },
+  "settingsChanged": {
+    "message": "Source or language changed. Start again."
+  },
+  "positionReset": {
+    "message": "Position reset."
+  },
+  "defaultsReset": {
+    "message": "Defaults restored."
+  },
+  "languageEnglishUS": {
+    "message": "English (US)"
+  },
+  "languageEnglishGB": {
+    "message": "English (UK)"
+  },
+  "languageChineseCN": {
+    "message": "Chinese (Simplified)"
+  },
+  "languageChineseTW": {
+    "message": "Chinese (Traditional)"
+  },
+  "languageSpanish": {
+    "message": "Spanish"
+  },
+  "languageFrench": {
+    "message": "French"
+  },
+  "languageGerman": {
+    "message": "German"
+  },
+  "languageItalian": {
+    "message": "Italian"
+  },
+  "languageJapanese": {
+    "message": "Japanese"
+  },
+  "languageKorean": {
+    "message": "Korean"
+  },
+  "languagePortuguese": {
+    "message": "Portuguese (Brazil)"
+  },
+  "languageHindi": {
+    "message": "Hindi"
+  },
+  "languageArabic": {
+    "message": "Arabic"
+  },
+  "overlayControls": {
+    "message": "Drag to move; drag edges to resize. Arrow keys move; Alt+arrow keys resize."
+  },
+  "waitingMedia": {
+    "message": "Waiting for media"
+  },
+  "languageCheckFailed": {
+    "message": "Could not check this language. Try again."
+  }
+}

@@ -1,0 +1,227 @@
+# Live Captions interface translations.
+# Message contexts are stable Firefox message identifiers.
+msgid ""
+msgstr "Language: zh_CN\nContent-Type: text/plain; charset=UTF-8\nMIME-Version: 1.0\nContent-Transfer-Encoding: 8bit\nProject-Id-Version: Live Captions 1.0.0\nPO-Revision-Date: 2026-11-26 00:00+0000\nLast-Translator: \nLanguage-Team: zh_CN\n"
+
+msgctxt "extensionName"
+msgid "Live Captions"
+msgstr "实时字幕"
+
+msgctxt "extensionDescription"
+msgid "Caption page media or microphone audio."
+msgstr "为网页媒体或麦克风音频生成字幕。"
+
+msgctxt "source"
+msgid "Audio source"
+msgstr "音频来源"
+
+msgctxt "sourceMedia"
+msgid "Page media"
+msgstr "网页媒体"
+
+msgctxt "sourceMicrophone"
+msgid "Microphone"
+msgstr "麦克风"
+
+msgctxt "microphoneHint"
+msgid "For loopback, set your system input to a monitor source."
+msgstr "如需回环音频，请将系统输入设为监听源。"
+
+msgctxt "language"
+msgid "Language"
+msgstr "语言"
+
+msgctxt "fontSize"
+msgid "Font size (px)"
+msgstr "字号（像素）"
+
+msgctxt "transparency"
+msgid "Background transparency"
+msgstr "背景透明度"
+
+msgctxt "start"
+msgid "Start captions"
+msgstr "开始字幕"
+
+msgctxt "stop"
+msgid "Stop captions"
+msgstr "停止字幕"
+
+msgctxt "resetPosition"
+msgid "Reset position"
+msgstr "重置位置"
+
+msgctxt "resetDefaults"
+msgid "Reset defaults"
+msgstr "恢复默认设置"
+
+msgctxt "captions"
+msgid "Captions"
+msgstr "字幕"
+
+msgctxt "close"
+msgid "Close"
+msgstr "关闭"
+
+msgctxt "downloadLanguage"
+msgid "Download language"
+msgstr "下载语言模型"
+
+msgctxt "listening"
+msgid "Listening"
+msgstr "正在聆听"
+
+msgctxt "waiting"
+msgid "Waiting for speech"
+msgstr "等待语音"
+
+msgctxt "starting"
+msgid "Starting..."
+msgstr "正在启动…"
+
+msgctxt "stopping"
+msgid "Stopping..."
+msgstr "正在停止…"
+
+msgctxt "modelNeeded"
+msgid "Download this language to start."
+msgstr "请先下载此语言的模型。"
+
+msgctxt "downloading"
+msgid "Downloading language..."
+msgstr "正在下载语言模型…"
+
+msgctxt "downloadFailed"
+msgid "Download failed. Try again."
+msgstr "下载失败。请重试。"
+
+msgctxt "languageUnavailable"
+msgid "This language is unavailable in Firefox."
+msgstr "Firefox 不支持此语言。"
+
+msgctxt "unsupported"
+msgid "Speech recognition is unavailable in this Firefox."
+msgstr "此 Firefox 无法使用语音识别。"
+
+msgctxt "pageUnavailable"
+msgid "Captions cannot run on this page."
+msgstr "无法在此页面运行字幕。"
+
+msgctxt "noMedia"
+msgid "No playing media. Play audio first."
+msgstr "未找到正在播放的媒体。请先播放音频。"
+
+msgctxt "noMediaAudio"
+msgid "No capturable audio. Try Microphone."
+msgstr "无法捕获音频。请尝试麦克风模式。"
+
+msgctxt "autoplayBlocked"
+msgid "Allow autoplay on this page, then retry."
+msgstr "请允许此页面自动播放后重试。"
+
+msgctxt "audioEnded"
+msgid "Page audio ended. Start again."
+msgstr "网页音频已结束。请重新启动字幕。"
+
+msgctxt "permissionDenied"
+msgid "Permission denied. Check Firefox permissions."
+msgstr "权限被拒绝。请检查 Firefox 权限。"
+
+msgctxt "captureFailed"
+msgid "Audio capture failed. Check the source and retry."
+msgstr "音频捕获失败。请检查音频来源后重试。"
+
+msgctxt "networkError"
+msgid "Speech service unavailable. Try again."
+msgstr "语音服务不可用。请重试。"
+
+msgctxt "recognitionError"
+msgid "Speech recognition failed. Try again."
+msgstr "语音识别失败。请重试。"
+
+msgctxt "storageError"
+msgid "Could not save settings."
+msgstr "无法保存设置。"
+
+msgctxt "actionFailed"
+msgid "Action failed. Try again."
+msgstr "操作失败。请重试。"
+
+msgctxt "settingsChanged"
+msgid "Source or language changed. Start again."
+msgstr "音频来源或语言已更改。请重新启动字幕。"
+
+msgctxt "positionReset"
+msgid "Position reset."
+msgstr "位置已重置。"
+
+msgctxt "defaultsReset"
+msgid "Defaults restored."
+msgstr "已恢复默认设置。"
+
+msgctxt "languageEnglishUS"
+msgid "English (US)"
+msgstr "英语（美国）"
+
+msgctxt "languageEnglishGB"
+msgid "English (UK)"
+msgstr "英语（英国）"
+
+msgctxt "languageChineseCN"
+msgid "Chinese (Simplified)"
+msgstr "中文（简体）"
+
+msgctxt "languageChineseTW"
+msgid "Chinese (Traditional)"
+msgstr "中文（繁体）"
+
+msgctxt "languageSpanish"
+msgid "Spanish"
+msgstr "西班牙语"
+
+msgctxt "languageFrench"
+msgid "French"
+msgstr "法语"
+
+msgctxt "languageGerman"
+msgid "German"
+msgstr "德语"
+
+msgctxt "languageItalian"
+msgid "Italian"
+msgstr "意大利语"
+
+msgctxt "languageJapanese"
+msgid "Japanese"
+msgstr "日语"
+
+msgctxt "languageKorean"
+msgid "Korean"
+msgstr "韩语"
+
+msgctxt "languagePortuguese"
+msgid "Portuguese (Brazil)"
+msgstr "葡萄牙语（巴西）"
+
+msgctxt "languageHindi"
+msgid "Hindi"
+msgstr "印地语"
+
+msgctxt "languageArabic"
+msgid "Arabic"
+msgstr "阿拉伯语"
+
+msgctxt "overlayControls"
+msgid "Drag to move; drag edges to resize. Arrow keys move; Alt+arrow keys resize."
+msgstr "拖动字幕可移动，拖动边缘可调整大小。方向键移动，Alt 加方向键调整大小。"
+
+msgctxt "waitingMedia"
+msgid "Waiting for media"
+msgstr "等待媒体播放"
+
+msgctxt "languageCheckFailed"
+msgid "Could not check this language. Try again."
+msgstr "无法检查此语言。请重试。"
+
+
+

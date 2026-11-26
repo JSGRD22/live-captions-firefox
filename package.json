@@ -1,0 +1,14 @@
+{
+  "name": "live-captions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal live captions for Firefox.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "check": "python3 tools/build.py --check && node test/run.cjs",
+    "package": "python3 tools/build.py --package"
+  }
+}

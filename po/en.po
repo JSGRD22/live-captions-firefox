@@ -1,0 +1,227 @@
+# Live Captions interface translations.
+# Message contexts are stable Firefox message identifiers.
+msgid ""
+msgstr "Language: en\nContent-Type: text/plain; charset=UTF-8\nMIME-Version: 1.0\nContent-Transfer-Encoding: 8bit\nProject-Id-Version: Live Captions 1.0.0\nPO-Revision-Date: 2026-11-26 00:00+0000\nLast-Translator: \nLanguage-Team: en\n"
+
+msgctxt "extensionName"
+msgid "Live Captions"
+msgstr "Live Captions"
+
+msgctxt "extensionDescription"
+msgid "Caption page media or microphone audio."
+msgstr "Caption page media or microphone audio."
+
+msgctxt "source"
+msgid "Audio source"
+msgstr "Audio source"
+
+msgctxt "sourceMedia"
+msgid "Page media"
+msgstr "Page media"
+
+msgctxt "sourceMicrophone"
+msgid "Microphone"
+msgstr "Microphone"
+
+msgctxt "microphoneHint"
+msgid "For loopback, set your system input to a monitor source."
+msgstr "For loopback, set your system input to a monitor source."
+
+msgctxt "language"
+msgid "Language"
+msgstr "Language"
+
+msgctxt "fontSize"
+msgid "Font size (px)"
+msgstr "Font size (px)"
+
+msgctxt "transparency"
+msgid "Background transparency"
+msgstr "Background transparency"
+
+msgctxt "start"
+msgid "Start captions"
+msgstr "Start captions"
+
+msgctxt "stop"
+msgid "Stop captions"
+msgstr "Stop captions"
+
+msgctxt "resetPosition"
+msgid "Reset position"
+msgstr "Reset position"
+
+msgctxt "resetDefaults"
+msgid "Reset defaults"
+msgstr "Reset defaults"
+
+msgctxt "captions"
+msgid "Captions"
+msgstr "Captions"
+
+msgctxt "close"
+msgid "Close"
+msgstr "Close"
+
+msgctxt "downloadLanguage"
+msgid "Download language"
+msgstr "Download language"
+
+msgctxt "listening"
+msgid "Listening"
+msgstr "Listening"
+
+msgctxt "waiting"
+msgid "Waiting for speech"
+msgstr "Waiting for speech"
+
+msgctxt "starting"
+msgid "Starting..."
+msgstr "Starting..."
+
+msgctxt "stopping"
+msgid "Stopping..."
+msgstr "Stopping..."
+
+msgctxt "modelNeeded"
+msgid "Download this language to start."
+msgstr "Download this language to start."
+
+msgctxt "downloading"
+msgid "Downloading language..."
+msgstr "Downloading language..."
+
+msgctxt "downloadFailed"
+msgid "Download failed. Try again."
+msgstr "Download failed. Try again."
+
+msgctxt "languageUnavailable"
+msgid "This language is unavailable in Firefox."
+msgstr "This language is unavailable in Firefox."
+
+msgctxt "unsupported"
+msgid "Speech recognition is unavailable in this Firefox."
+msgstr "Speech recognition is unavailable in this Firefox."
+
+msgctxt "pageUnavailable"
+msgid "Captions cannot run on this page."
+msgstr "Captions cannot run on this page."
+
+msgctxt "noMedia"
+msgid "No playing media. Play audio first."
+msgstr "No playing media. Play audio first."
+
+msgctxt "noMediaAudio"
+msgid "No capturable audio. Try Microphone."
+msgstr "No capturable audio. Try Microphone."
+
+msgctxt "autoplayBlocked"
+msgid "Allow autoplay on this page, then retry."
+msgstr "Allow autoplay on this page, then retry."
+
+msgctxt "audioEnded"
+msgid "Page audio ended. Start again."
+msgstr "Page audio ended. Start again."
+
+msgctxt "permissionDenied"
+msgid "Permission denied. Check Firefox permissions."
+msgstr "Permission denied. Check Firefox permissions."
+
+msgctxt "captureFailed"
+msgid "Audio capture failed. Check the source and retry."
+msgstr "Audio capture failed. Check the source and retry."
+
+msgctxt "networkError"
+msgid "Speech service unavailable. Try again."
+msgstr "Speech service unavailable. Try again."
+
+msgctxt "recognitionError"
+msgid "Speech recognition failed. Try again."
+msgstr "Speech recognition failed. Try again."
+
+msgctxt "storageError"
+msgid "Could not save settings."
+msgstr "Could not save settings."
+
+msgctxt "actionFailed"
+msgid "Action failed. Try again."
+msgstr "Action failed. Try again."
+
+msgctxt "settingsChanged"
+msgid "Source or language changed. Start again."
+msgstr "Source or language changed. Start again."
+
+msgctxt "positionReset"
+msgid "Position reset."
+msgstr "Position reset."
+
+msgctxt "defaultsReset"
+msgid "Defaults restored."
+msgstr "Defaults restored."
+
+msgctxt "languageEnglishUS"
+msgid "English (US)"
+msgstr "English (US)"
+
+msgctxt "languageEnglishGB"
+msgid "English (UK)"
+msgstr "English (UK)"
+
+msgctxt "languageChineseCN"
+msgid "Chinese (Simplified)"
+msgstr "Chinese (Simplified)"
+
+msgctxt "languageChineseTW"
+msgid "Chinese (Traditional)"
+msgstr "Chinese (Traditional)"
+
+msgctxt "languageSpanish"
+msgid "Spanish"
+msgstr "Spanish"
+
+msgctxt "languageFrench"
+msgid "French"
+msgstr "French"
+
+msgctxt "languageGerman"
+msgid "German"
+msgstr "German"
+
+msgctxt "languageItalian"
+msgid "Italian"
+msgstr "Italian"
+
+msgctxt "languageJapanese"
+msgid "Japanese"
+msgstr "Japanese"
+
+msgctxt "languageKorean"
+msgid "Korean"
+msgstr "Korean"
+
+msgctxt "languagePortuguese"
+msgid "Portuguese (Brazil)"
+msgstr "Portuguese (Brazil)"
+
+msgctxt "languageHindi"
+msgid "Hindi"
+msgstr "Hindi"
+
+msgctxt "languageArabic"
+msgid "Arabic"
+msgstr "Arabic"
+
+msgctxt "overlayControls"
+msgid "Drag to move; drag edges to resize. Arrow keys move; Alt+arrow keys resize."
+msgstr "Drag to move; drag edges to resize. Arrow keys move; Alt+arrow keys resize."
+
+msgctxt "waitingMedia"
+msgid "Waiting for media"
+msgstr "Waiting for media"
+
+msgctxt "languageCheckFailed"
+msgid "Could not check this language. Try again."
+msgstr "Could not check this language. Try again."
+
+
+

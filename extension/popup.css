@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light dark;
+  font: menu;
+}
+
+body {
+  width: 288px;
+  margin: 16px;
+}
+
+h1 {
+  font-size: 1.15rem;
+  margin: 0 0 16px;
+}
+
+fieldset {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+label:not(:first-child) {
+  margin-top: 4px;
+}
+
+input, select, button {
+  font: inherit;
+  min-width: 0;
+}
+
+select, input[type="number"], button {
+  padding: 6px 8px;
+}
+
+button {
+  min-height: 32px;
+}
+
+#toggle {
+  margin-top: 8px;
+}
+
+.range, .resets {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.range input, .resets button {
+  flex: 1;
+}
+
+output {
+  min-width: 4ch;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+progress {
+  width: 100%;
+}
+
+#status {
+  margin: 12px 0 0;
+  line-height: 1.4;
+}
+
+#status:empty {
+  display: none;
+}
+
+[hidden] {
+  display: none;
+}
